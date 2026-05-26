@@ -1,0 +1,13 @@
+pandas
+numpy
+pyarrow
+sqlalchemy
+psycopg2-binary
+xgboost
+scikit-learn
+great-expectations
+streamlit
+apache-airflow
+presidio-analyzer
+presidio-anonymizer
+spacy
